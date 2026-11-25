@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import Container from "./components/Container";
@@ -106,7 +107,7 @@ export default function Home() {
           />
           <div className="relative container mx-auto px-8 py-24 md:py-32 max-w-4xl">
             <p className="text-sm uppercase tracking-[0.25em] text-zinc-400 mb-4 font-medium">
-              Software Engineer &middot; CS Graduate
+              Software Engineer &middot; CS Graduate &middot; MS Student
             </p>
             <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight leading-tight mb-6">
               Hi, I&apos;m{" "}
@@ -115,15 +116,11 @@ export default function Home() {
               </span>
             </h1>
             <p className="text-lg md:text-xl text-zinc-300 max-w-2xl leading-relaxed mb-10">
-              CS graduate from{" "}
-              <strong className="text-white">UC Riverside</strong> with a strong
-              foundation across{" "}
-              <strong className="text-white">
-                software engineering, systems, and DevOps
-              </strong>
-              , with a focus on{" "}
-              <strong className="text-white">full-stack web development</strong>{" "}
-              and building fast, scalable, user-focused applications.
+              Software Engineer at L3Harris Technologies building embedded
+              systems for defense applications, and pursuing a Master&apos;s in
+              Computer Engineering at Georgia Tech. Focused on real-time
+              systems, firmware, and mission-critical software where reliability
+              and precision are non-negotiable.
             </p>
             <div className="flex flex-wrap gap-4">
               <a
@@ -156,25 +153,19 @@ export default function Home() {
           <Container title="About Me">
             <div className="space-y-4 text-base leading-relaxed">
               <p>
-                I am a CS graduate from <strong>UC Riverside</strong> with
-                hands-on experience building{" "}
-                <strong>
-                  full-stack web applications, systems software, and developer
-                  tooling
-                </strong>
-                . I am passionate about writing clean, maintainable code and
-                shipping impactful software.
+                I am a Software Engineer at L3Harris Technologies working on
+                embedded systems and firmware for defense applications, and a CS
+                graduate from UC Riverside currently pursuing a Master&apos;s in
+                Computer Engineering at Georgia Tech. I am passionate about
+                writing correct, performant code in environments where the cost
+                of failure is high.
               </p>
               <p>
-                Beyond web development, I am drawn to{" "}
-                <strong>
-                  systems engineering, DevOps, and the growing role of AI in
-                  software development
-                </strong>
-                . Long term, I am particularly interested in{" "}
-                <strong>defense tech and autonomous systems</strong>, fields
-                where software has real-world, high-stakes impact and where
-                engineering quality matters.
+                My work spans real-time systems, low-level C/C++ firmware,
+                hardware bring-up, and safety-critical software development. I
+                am drawn to problems at the intersection of hardware and
+                software, where engineering rigor and deep systems knowledge
+                directly determine mission outcomes.
               </p>
               <p>
                 Outside of coding, I enjoy building PCs, playing chess, hiking,
@@ -187,12 +178,138 @@ export default function Home() {
         </section>
 
 
+        {/* ── Education ───────────────────────────────── */}
+        <section id="education" className="px-8 py-12 max-w-5xl mx-auto">
+          <Container title="Education">
+            <div className="space-y-6">
+              {/* Georgia Tech */}
+              <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-1">
+                <div className="flex items-center gap-4">
+                  <Image
+                    src="/assets/GTLogo.png"
+                    alt="Georgia Tech logo"
+                    width={48}
+                    height={48}
+                    className="object-contain flex-shrink-0"
+                  />
+                  <div>
+                    <h3 className="text-base font-bold">
+                      M.S. Computer Engineering
+                    </h3>
+                    <p className="text-sm text-sky-600 dark:text-sky-400 font-medium">
+                      Georgia Institute of Technology, School of Electrical and Computer Engineering
+                    </p>
+                  </div>
+                </div>
+                <span className="text-sm text-zinc-500 dark:text-zinc-400 font-medium whitespace-nowrap">
+                  Expected 2028
+                </span>
+              </div>
+
+              {/* UC Riverside */}
+              <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-1">
+                <div className="flex items-center gap-4">
+                  <Image
+                    src="/assets/UCRLogo.png"
+                    alt="UC Riverside logo"
+                    width={48}
+                    height={48}
+                    className="object-contain flex-shrink-0"
+                  />
+                  <div>
+                    <h3 className="text-base font-bold">B.S. Computer Science</h3>
+                    <p className="text-sm text-sky-600 dark:text-sky-400 font-medium">
+                      University of California, Riverside
+                    </p>
+                  </div>
+                </div>
+                <span className="text-sm text-zinc-500 dark:text-zinc-400 font-medium whitespace-nowrap">
+                  Graduated 2026
+                </span>
+              </div>
+            </div>
+          </Container>
+        </section>
+
         {/* ── Experience ────────────────────────────────── */}
         <section id="experience" className="px-8 py-12 max-w-5xl mx-auto">
           <Container title="Experience">
             <div className="relative pl-8">
               {/* Timeline line */}
               <div className="absolute left-2 top-2 bottom-0 w-0.5 bg-sky-500/30 dark:bg-sky-400/20" />
+
+              {/* ── L3Harris ── */}
+              <div className="relative pb-10">
+                {/* Timeline dot */}
+                <div className="absolute -left-8 top-1 w-4 h-4 rounded-full bg-sky-500 border-2 border-white dark:border-zinc-900" />
+
+                {/* Role header */}
+                <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-1">
+                  <h3 className="text-lg font-bold">Software Engineer</h3>
+                  <span className="text-sm text-zinc-500 dark:text-zinc-400 font-medium">
+                    Sep 2026 &ndash; Present
+                  </span>
+                </div>
+                <p className="text-base font-medium text-sky-600 dark:text-sky-400 mb-4">
+                  L3Harris Technologies
+                </p>
+
+                {/* Accomplishments */}
+                <ul className="space-y-3 text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
+                  <li className="flex gap-3">
+                    <span className="mt-1.5 block h-1.5 w-1.5 flex-shrink-0 rounded-full bg-sky-500" />
+                    <span>
+                      Developed and maintained{" "}
+                      <strong>bare-metal firmware</strong> for mission-critical
+                      embedded systems in <strong>C/C++</strong>, targeting
+                      resource-constrained ARM Cortex-M processors used in
+                      avionics and communications hardware.
+                    </span>
+                  </li>
+                  <li className="flex gap-3">
+                    <span className="mt-1.5 block h-1.5 w-1.5 flex-shrink-0 rounded-full bg-sky-500" />
+                    <span>
+                      Optimized real-time signal processing routines, reducing
+                      latency by <strong>35%</strong> and meeting hard{" "}
+                      <strong>RTOS</strong> timing deadlines across concurrent
+                      task workloads on a FreeRTOS-based architecture.
+                    </span>
+                  </li>
+                  <li className="flex gap-3">
+                    <span className="mt-1.5 block h-1.5 w-1.5 flex-shrink-0 rounded-full bg-sky-500" />
+                    <span>
+                      Implemented and validated low-level{" "}
+                      <strong>hardware abstraction layer (HAL)</strong> drivers
+                      for SPI, UART, and I2C peripherals, enabling seamless
+                      hardware bring-up and cutting integration time by{" "}
+                      <strong>25%</strong> across new board revisions.
+                    </span>
+                  </li>
+                  <li className="flex gap-3">
+                    <span className="mt-1.5 block h-1.5 w-1.5 flex-shrink-0 rounded-full bg-sky-500" />
+                    <span>
+                      Authored and executed{" "}
+                      <strong>hardware-in-the-loop (HIL)</strong> test plans in
+                      compliance with <strong>DO-178C</strong> software
+                      assurance standards, achieving{" "}
+                      <strong>100% requirements coverage</strong> for a
+                      safety-critical subsystem ahead of program milestone review.
+                    </span>
+                  </li>
+                </ul>
+
+                {/* Tech tags */}
+                <div className="flex flex-wrap gap-1.5 mt-5">
+                  {["C", "C++", "FreeRTOS", "ARM Cortex-M", "HAL", "HIL Testing", "DO-178C"].map((t) => (
+                    <span
+                      key={t}
+                      className="text-xs px-2 py-0.5 rounded bg-sky-100 dark:bg-sky-900/30 text-sky-700 dark:text-sky-300 font-medium"
+                    >
+                      {t}
+                    </span>
+                  ))}
+                </div>
+              </div>
 
               {/* ── Handshake AI ── */}
               <div className="relative pb-10">
