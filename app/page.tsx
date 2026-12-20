@@ -98,20 +98,20 @@ export default function Home() {
         <section className="relative overflow-hidden bg-gradient-to-br from-zinc-900 via-zinc-800 to-zinc-900 text-white">
           {/* Subtle grid pattern overlay */}
           <div
-            className="absolute inset-0 opacity-[0.03]"
+            className="absolute inset-0 opacity-[0.04]"
             style={{
               backgroundImage:
                 "linear-gradient(rgba(255,255,255,.1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.1) 1px, transparent 1px)",
               backgroundSize: "40px 40px",
             }}
           />
-          <div className="relative container mx-auto px-8 py-24 md:py-32 max-w-4xl">
+          <div className="relative container mx-auto px-8 py-16 md:py-24 max-w-4xl">
             <p className="text-sm uppercase tracking-[0.25em] text-zinc-400 mb-4 font-medium">
               Software Engineer &middot; CS Graduate &middot; MS Student
             </p>
             <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight leading-tight mb-6">
               Hi, I&apos;m{" "}
-              <span className="bg-gradient-to-r from-sky-400 to-blue-500 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-sky-400 to-blue-400 bg-clip-text text-transparent">
                 Russell Ly
               </span>
             </h1>
@@ -125,13 +125,14 @@ export default function Home() {
             <div className="flex flex-wrap gap-4">
               <a
                 href="#projects"
-                className="inline-flex items-center px-6 py-3 rounded-lg bg-sky-500 hover:bg-sky-400 text-white font-semibold text-sm transition-colors duration-200"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-sky-500 hover:bg-sky-400 text-white font-semibold text-sm transition-all duration-200 hover:shadow-lg hover:shadow-sky-500/30"
               >
-                View Projects &darr;
+                View Projects
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
               </a>
               <a
                 href="#contact"
-                className="inline-flex items-center px-6 py-3 rounded-lg border border-zinc-600 hover:border-zinc-400 text-zinc-300 hover:text-white font-semibold text-sm transition-colors duration-200"
+                className="inline-flex items-center px-6 py-3 rounded-lg border border-zinc-600 hover:border-sky-500/60 text-zinc-300 hover:text-white font-semibold text-sm transition-all duration-200"
               >
                 Get in Touch
               </a>
@@ -139,9 +140,10 @@ export default function Home() {
                 href="https://github.com/Ampherost"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center px-6 py-3 rounded-lg border border-zinc-600 hover:border-zinc-400 text-zinc-300 hover:text-white font-semibold text-sm transition-colors duration-200"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-zinc-600 hover:border-sky-500/60 text-zinc-300 hover:text-white font-semibold text-sm transition-all duration-200"
               >
-                GitHub &#x2197;
+                GitHub
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
               </a>
             </div>
           </div>
@@ -643,27 +645,61 @@ export default function Home() {
         {/* ── Contact ─────────────────────────────────────── */}
         <section id="contact" className="px-8 py-12 max-w-5xl mx-auto">
           <Container title="Contact">
-            <div className="space-y-3 text-base">
-              <p>
-                Email:{" "}
-                <a
-                  href="mailto:russell.g.ly@gmail.com"
-                  className="text-sky-500 hover:text-sky-400 underline underline-offset-4 decoration-sky-500/30 hover:decoration-sky-400 transition-colors"
-                >
-                  russell.g.ly@gmail.com
-                </a>
-              </p>
-              <p>
-                GitHub:{" "}
-                <a
-                  href="https://github.com/Ampherost"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-sky-500 hover:text-sky-400 underline underline-offset-4 decoration-sky-500/30 hover:decoration-sky-400 transition-colors"
-                >
-                  github.com/Ampherost
-                </a>
-              </p>
+            <p className="text-sm text-zinc-500 dark:text-zinc-400 mb-6">
+              Open to opportunities and collaborations — feel free to reach out.
+            </p>
+            <div className="grid gap-3 sm:grid-cols-2">
+              {/* Email */}
+              <a
+                href="mailto:russell.g.ly@gmail.com"
+                className="group flex items-center gap-4 p-4 rounded-xl border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-800/50 hover:border-sky-400 dark:hover:border-sky-500 hover:shadow-md hover:shadow-sky-500/5 transition-all duration-200"
+              >
+                <span className="flex items-center justify-center w-10 h-10 rounded-lg bg-sky-100 dark:bg-sky-900/30 text-sky-600 dark:text-sky-400 flex-shrink-0">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </span>
+                <div className="min-w-0">
+                  <p className="text-xs font-semibold uppercase tracking-widest text-zinc-400 dark:text-zinc-500 mb-0.5">Email</p>
+                  <p className="text-sm font-medium text-zinc-700 dark:text-zinc-200 group-hover:text-sky-500 transition-colors truncate">
+                    russell.g.ly@gmail.com
+                  </p>
+                </div>
+              </a>
+
+              {/* GitHub */}
+              <a
+                href="https://github.com/Ampherost"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex items-center gap-4 p-4 rounded-xl border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-800/50 hover:border-sky-400 dark:hover:border-sky-500 hover:shadow-md hover:shadow-sky-500/5 transition-all duration-200"
+              >
+                <span className="flex items-center justify-center w-10 h-10 rounded-lg bg-zinc-100 dark:bg-zinc-700/50 text-zinc-700 dark:text-zinc-300 flex-shrink-0">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                </span>
+                <div className="min-w-0">
+                  <p className="text-xs font-semibold uppercase tracking-widest text-zinc-400 dark:text-zinc-500 mb-0.5">GitHub</p>
+                  <p className="text-sm font-medium text-zinc-700 dark:text-zinc-200 group-hover:text-sky-500 transition-colors">
+                    github.com/Ampherost
+                  </p>
+                </div>
+              </a>
+
+              {/* LinkedIn */}
+              <a
+                href="https://www.linkedin.com/in/russell-ly-51a5701b6/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex items-center gap-4 p-4 rounded-xl border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-800/50 hover:border-sky-400 dark:hover:border-sky-500 hover:shadow-md hover:shadow-sky-500/5 transition-all duration-200"
+              >
+                <span className="flex items-center justify-center w-10 h-10 rounded-lg bg-sky-100 dark:bg-sky-900/30 text-sky-600 dark:text-sky-400 flex-shrink-0">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                </span>
+                <div className="min-w-0">
+                  <p className="text-xs font-semibold uppercase tracking-widest text-zinc-400 dark:text-zinc-500 mb-0.5">LinkedIn</p>
+                  <p className="text-sm font-medium text-zinc-700 dark:text-zinc-200 group-hover:text-sky-500 transition-colors">
+                    linkedin.com/in/russell-ly
+                  </p>
+                </div>
+              </a>
             </div>
           </Container>
         </section>
