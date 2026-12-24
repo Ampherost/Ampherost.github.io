@@ -120,7 +120,7 @@ export default function Home() {
               systems for defense applications, and pursuing a Master&apos;s in
               Computer Engineering at Georgia Tech. Focused on real-time
               systems, firmware, and mission-critical software where reliability
-              and precision are non-negotiable.
+              and precision are critical.
             </p>
             <div className="flex flex-wrap gap-4">
               <a
